@@ -8,6 +8,7 @@ export_formats:
   - owl
 workflows:
  - docs
+ - qc
 release_artefacts:
   - base
   - root
@@ -33,5 +34,6 @@ custom_makefile_header: |
   # 5. [Run COB tests](cob_test)
   # 6. [Run everything (COB products and release pipeline)](all)
 create_obo_metadata: FALSE
+manage_import_declarations: false
 documentation:
   documentation_system: mkdocs
