@@ -1,13 +1,7 @@
-*.old
-*.tmp
-/catalog-v001.xml
-build/robot.jar
-build/cob-annotations.ttl
-cob-to-external.ttl
-cob-to-external.sssom.owl
-build/
+# ODK-managed rules, do not modify
+# If you need to add your own ignore rules, you may do so below
+# the "End ODK-managed rules" marker at the end of this file.
 .DS_Store
-
 semantic.cache
 bin/
 
@@ -15,17 +9,36 @@ bin/
 *.tmp.obo
 *.tmp.owl
 *.tmp.json
+*-relation-graph.tsv.gz
+.template.db
+
+.github/token.txt
+
+/cob.owl
+/cob.obo
+/cob.json
+/cob.db
+/cob-base.*
+/cob-basic.*
+/cob-full.*
+/cob-simple.*
+/cob-simple-non-classified.*
+/mappings/
+/patterns/
+/reports/
+/subsets/
+/bridges/
 
 src/ontology/mirror
 src/ontology/mirror/*
 src/ontology/reports/*
+!src/ontology/reports/release-diff.md
 src/ontology/cob.owl
 src/ontology/cob.obo
 src/ontology/cob.json
-src/ontology/cob.tsv
+src/ontology/cob.db
 src/ontology/cob-base.*
 src/ontology/cob-basic.*
-src/ontology/cob-edit.owl
 src/ontology/cob-full.*
 src/ontology/cob-simple.*
 src/ontology/cob-simple-non-classified.*
@@ -37,10 +50,16 @@ src/ontology/ontologyterms.txt
 src/ontology/simple_seed.txt
 src/ontology/patterns
 src/ontology/merged-cob-edit.owl
+src/ontology/cob-edit.properties
+src/ontology/bridges
 
 src/ontology/target/
 src/ontology/tmp/*
+!src/ontology/tmp/.gitkeep
 !src/ontology/tmp/README.md
+
+src/ontology/run.sh.conf
+src/ontology/run.sh.env
 
 src/ontology/imports/*_terms_combined.txt
 
@@ -48,6 +67,24 @@ src/patterns/data/**/*.ofn
 src/patterns/data/**/*.txt
 src/patterns/pattern_owl_seed.txt
 src/patterns/all_pattern_terms.txt
+
+# End of ODK-managed rules
+*.old
+/catalog-v001.xml
+build/robot.jar
+build/cob-annotations.ttl
+cob-to-external.ttl
+cob-to-external.sssom.owl
+build/
+
+
+
+src/ontology/cob.tsv
+src/ontology/cob-edit.owl
+
+
+
+
 src/ontology/README-editors.md
 src/ontology/products/
 src/ontology/cob-native.owl
